@@ -1,0 +1,3 @@
+do {
+    puts("Hola Mundo");
+} while (0);

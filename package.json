@@ -1,0 +1,13 @@
+{
+  "name": "analizador-subc",
+  "version": "1.0.0",
+  "description": "Analizador sublanguaje C - UTN FRM",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "antlr4": "^4.13.2"
+  }
+}

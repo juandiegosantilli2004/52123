@@ -1,0 +1,3 @@
+do {
+    puts("Condicion invalida");
+} while (2);

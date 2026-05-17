@@ -1,0 +1,9 @@
+do {
+    puts("Primera linea");
+    puts("Segunda linea");
+    break;
+} while (1);
+do {
+    puts("Otro bucle");
+    puts("Con dos salidas");
+} while (0);
